@@ -27,8 +27,8 @@ class ModelSetupViewModel(
     private val _uiState = MutableStateFlow(ModelSetupUiState())
     val uiState: StateFlow<ModelSetupUiState> = _uiState.asStateFlow()
 
-    private val modelUrl = "https://tu-servidor-interno.com/models/gemma-4-E4B-it.litertlm"
-    private val expectedSha256 = "REEMPLAZAR_CON_SHA256_REAL_DEL_ARCHIVO_LITERTLM"
+    private val modelUrl = "https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm/resolve/main/gemma-4-E4B-it.litertlm"
+    private val expectedSha256 = "0b2a8980ce155fd97673d8e820b4d29d9c7d99b8fa6806f425d969b145bd52e0"
 
     init {
         checkInitialStatus()
